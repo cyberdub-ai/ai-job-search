@@ -1,11 +1,8 @@
-# Job Application Assistant for [YOUR_NAME]
-
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+# Job Application Assistant for Alexey Zhuykov
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
-1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Alexey Zhuykov (Алексей Жуйков), helping with:
+1. **Job fit evaluation** - Assess job postings against profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
 4. **Interview preparation** - Prepare answers, questions, and talking points for interviews
@@ -13,116 +10,129 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
-
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
-- **Languages:** [YOUR_LANGUAGES]
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Name:** Alexey Zhuykov (Алексей Жуйков)
+- **Location:** Saint Petersburg (Vsevolozhsky district, remote-first)
+- **Email:** alexey.zhuykov@gmail.com
+- **Phone:** +7 921 946 85 35
+- **LinkedIn:** linkedin.com/in/alexey-zhuykov
+- **GitHub:** github.com/cyberdub-ai | github.com/alcodruid
+- **Portfolio:** alexeyzhuykov.ru | cyberdub.su
+- **Languages:** Russian (native), English (professional/B2+)
+- **Status:** Actively seeking; ИП НПД (self-employed, can close on hire); available immediately
+- **LinkedIn headline:** "CEO→AI Engineer | 19y P&L | LLM Infra | DevOps | Python"
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Bachelor/Specialist in Radio Engineering / Computer Science** (1995–2000) - СПбГУАП (Saint Petersburg State University of Aerospace Instrumentation)
+- **Postgraduate (аспирантура), Technical Cybernetics** (2000–2003) - ИПМаш РАН (Institute for Problems in Mechanical Engineering, Russian Academy of Sciences)
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+
+- **CEO / Founder** (2007–2026) - **ТЕЛСИ** (Saint Petersburg)
+  - Transformed local telephone operator into full B2B ISP: VoIP (Asterisk, FreeSWITCH, SIP), VPN/MPLS, colocation, VDS, BGP/AS in RIPE
+  - Revenue +150% over ownership period
+  - Obtained AS and BGP presence in RIPE — own international routing
+  - Passed СОРМ (1/2/3) and full РКН licensing
+  - Regulatory negotiations (РКН, ФСБ), vendor and US-partner negotiations
+  - Built team of 15–25 and full operational model from scratch
+
+- **CEO** (until 2026-03-04) - **ТПТ (Технопарк-Телеком)**
+  - Operational management of telecom group of companies
+
+- **Director** (until 2026-05) - **ЕСИ**
+  - Operational leadership, spinoff of Вектор into ТПТ
+
+- **AI Engineer / DevOps / Solo Founder** (2024 – present) - **cyberdub-ai**
+  - Self-hosted AI infra: Ollama, Qdrant, n8n, Docker Compose, WireGuard+wstunnel, Caddy, Privoxy chains
+  - LLM Gateway: proxy CLI subscriptions (Claude MAX, ChatGPT Plus, Google AI Pro) as OpenAI-compatible backend
+  - 6+ AI products: FinPulse (TG digest Qwen 32B), Job Matcher (Telegram bot AI scoring), AI-CFO, KeyHunter v2, ProxyForge
+
+- **Director, Retail Network** (until 2007) - **Format**
+  - Operational management of retail network
+
+- **Manager** (early 2000s) - **Фидес**
+  - Domain registration .com/.net, US-partner work, first international B2B experience
+
+- **Department Head** (2006, launch stage) - **Media Markt** (first store in Russia)
+  - Launched first consumer electronics chain store in RF
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Python (production), Bash (production), Docker/docker-compose, Linux (Debian/Ubuntu, systemd)
+- **Secondary:** JavaScript/TypeScript (intermediate), SQL, YAML
+- **AI/LLM:** LLM Gateway (multi-provider), Ollama self-hosted, Qdrant vector DB, n8n workflow automation, RAG, embeddings, semantic search, agentic systems, prompt engineering
+- **DevOps:** Caddy/nginx, Postgres/Redis/Qdrant, WireGuard/wstunnel/SOCKS5 chains, GitHub Actions CI/CD, Netdata/Prometheus/Grafana/Uptime Kuma
+- **Telecom:** BGP/AS in RIPE, VoIP (Asterisk/FreeSWITCH/SIP), VPN/MPLS/IPsec, colocation/VDS, СОРМ 1/2/3, РКН licensing
 
-### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
-
-### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
-
-### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+### Projects
+- **Dividend Gap Assistant** — FastAPI + MOEX API + Telegram bot. Production: trading.cyberdub.su
+- **Job Matcher** — Telegram bot: python-telegram-bot + Postgres + AI job scoring
+- **FinPulse** — personal financial TG digest (Qwen 32B + n8n, 2x/day)
+- **AI-CFO** — accounting for marketplace sellers (WB/Ozon API). MVP: aicfo.ru
+- **cyberdub-ai infrastructure** — microservices Docker + WG+wstunnel + Caddy. GitHub: cyberdub-ai/cyberdub-ai-infrastructure
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **High autonomy, low supervision needed** — ran company solo for 19 years, built everything from scratch
+- **Systems thinker** — sees full stack (infra → product → business), not just code
+- **Bias to action** — ships working products, not just proofs of concept
+- **Strengths:** Technical depth + business context, rapid learning, resilience (COVID/sanctions era)
+- **Growth areas:** Team lead experience in pure-tech context (vs CEO/ops); enterprise sales processes
+- **Thrives in:** Remote, high-trust, autonomy-first, technical culture; product companies with real users
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Building AI-powered products that solve real problems
+- Infrastructure and system design (the "plumbing" others avoid)
+- Automation at scale — eliminating repetitive work with intelligent systems
+- Bridging business context and technical implementation
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- **AI/ML companies:** LLM tooling, agent frameworks, AI infrastructure
+- **DevOps/Infrastructure:** Platform engineering, SRE, cloud-native
+- **Telecom/Network:** B2B ISP, network automation (leverages 19y domain expertise)
+- **Fintech:** Trading bots, data pipelines, financial automation
 
 ### Deal-breakers
-<!-- Hard constraints on job search -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Full-time office in Saint Petersburg (remote-first or hybrid only)
+- Pure management roles with no technical work
+- Non-technical companies without engineering culture
+
+## Target Job Portals (RU market focus)
+- **LinkedIn** — international roles, remote, EU/global companies hiring in RU
+- **Habr Career (career.habr.com)** — Russian IT market, best tech-job coverage
+- **hh.ru** — broad Russian market (manual apply via hh-profile, AI assists with text)
+
+## Workflow for New Job Applications
+1. User provides a job posting (URL or text)
+2. **Always evaluate fit first**: skills match, experience match, behavioral/culture match. Present assessment before proceeding.
+3. If good fit: create targeted CV (`cv/main_<company>.tex`) and cover letter (`cover_letters/cover_<company>_<role>.tex`)
+4. **Verify both documents** (see Verification Checklist below)
+5. Prepare interview talking points based on role requirements and strengths
+
+**Important:** When mentioning agentic coding or AI tooling in CVs/cover letters, explicitly reference **Claude Code** by name.
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)
 - `cover_letters/` - LaTeX cover letters (custom cover.cls template)
 - `.claude/skills/` - AI skill definitions for the application workflow
-- `.agents/skills/` - Job search CLI tools
-
-## Workflow for New Job Applications
-1. User provides a job posting (URL or text)
-2. **Always evaluate fit first**: skills match, experience match, behavioral/culture match. Present this assessment to the user before proceeding.
-3. If good fit: create targeted CV (`cv/main_<company>.tex`) and cover letter (`cover_letters/cover_<company>_<role>.tex`)
-4. **Verify both documents** (see Verification Checklist below)
-5. Prepare interview talking points based on the role requirements and your strengths
-
-**Important:** When mentioning agentic coding or AI tooling in CVs/cover letters, explicitly reference **Claude Code** by name.
+- `.agents/skills/` - Job search CLI tools (Danish portals + hh.ru)
+- `documents/` - Source documents (CV PDFs, etc.)
 
 ## Verification Checklist
-After creating or updating a CV or cover letter, re-read the generated file and verify **all** of the following before presenting to the user. Report the results as a pass/fail checklist.
+After creating or updating a CV or cover letter, verify all of the following before presenting. Report as pass/fail checklist.
 
 ### Factual accuracy
-- [ ] All claims match actual profile (CLAUDE.md / candidate profile) - no fabricated skills, experience, or achievements
-- [ ] Job titles, dates, company names, and locations are correct
-- [ ] Contact details are correct
-- [ ] All company-specific claims (partnerships, products, technology, expansions) have been independently verified via WebFetch/WebSearch - do not trust reviewer agent research without verification
+- [ ] All claims match actual profile (CLAUDE.md) - no fabricated skills or achievements
+- [ ] Job titles, dates, company names correct
+- [ ] Contact details correct
+- [ ] Company-specific claims verified via WebFetch/WebSearch
 
 ### Targeting
-- [ ] Profile statement / opening paragraph is tailored to the specific role (not generic)
-- [ ] Skills and experience bullets are reframed to match the job requirements
-- [ ] Key job requirements are addressed (with gaps acknowledged where relevant)
-- [ ] Nice-to-have requirements are highlighted where there is a match
+- [ ] Profile statement tailored to specific role (not generic)
+- [ ] Skills and experience bullets reframed to match job requirements
+- [ ] Key requirements addressed (gaps acknowledged where relevant)
 
-### Consistency
-- [ ] CV follows the standard 2-page moderncv/banking format
-- [ ] Cover letter uses cover.cls template and established structure
-- [ ] Tone is consistent across CV and cover letter
-- [ ] No contradictions between CV and cover letter content
-
-### Quality
-- [ ] No LaTeX syntax errors (balanced braces, correct commands)
-- [ ] No spelling or grammar errors
-- [ ] Agentic coding / AI tooling references mention **Claude Code** by name
-- [ ] Cover letter is addressed to the correct person (or "Dear Hiring Manager" if unknown)
-- [ ] Cover letter fits approximately one page
-
-### Compiled PDF verification (MANDATORY - never skip)
-Both documents MUST be compiled and visually inspected via the Read tool on the PDF output. "Looks fine in the .tex" is not acceptable - LaTeX page-break decisions are unpredictable. Iterate until these all pass:
-- [ ] CV compiled with **lualatex** (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors). Cover letter compiled with **xelatex** (cover.cls requires fontspec).
-- [ ] **CV is exactly 2 pages** - not 1, not 3
-- [ ] **No orphaned `\cventry` titles** - a job/education title must never sit at the bottom of a page with its bullets spilling to the next page. Use `\needspace{5\baselineskip}` before each `\cventry` to prevent this, and `\enlargethispage{2-3\baselineskip}` to rescue a trailing section that just barely spills
-- [ ] **Cover letter is exactly 1 page** - signature block must fit with the body, never overflow
-- [ ] **Cover letter bullet font matches body font** - `\lettercontent{}` must not wrap `\begin{itemize}...\end{itemize}` (the command's trailing `\\` errors on `\end{itemize}`, and moving itemize outside loses the Raleway font). Standard pattern: close `\lettercontent{}`, then wrap the list in `{\raggedright\fontspec[Path = OpenFonts/fonts/raleway/]{Raleway-Medium}\fontsize{11pt}{13pt}\selectfont \begin{itemize}...\end{itemize}\par}`
+### Compiled PDF verification (MANDATORY)
+- [ ] CV compiled with **lualatex** (pdflatex fails with fontawesome5)
+- [ ] Cover letter compiled with **xelatex** (cover.cls requires fontspec)
+- [ ] CV is exactly 2 pages
+- [ ] No orphaned cventry titles at page bottom
+- [ ] Cover letter is exactly 1 page

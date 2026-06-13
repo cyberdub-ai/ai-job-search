@@ -10,23 +10,15 @@
 \moderncvstyle{banking}
 \moderncvcolor{blue}
 
-% Force both first and last name AND section headings to render in moderncv
-% blue (color1). Default banking on lualatex+MiKTeX leaves these black, which
-% looks inconsistent with the rest of the blue accent scheme.
-\renewcommand*{\firstnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
-\renewcommand*{\lastnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
+% Force name and section headings to use color1 (blue accent).
+% moderncv TeX Live 2023 uses \namefont/\namestyle, not \firstnamestyle/\lastnamestyle.
+\renewcommand*{\namefont}{\fontsize{34}{36}\bfseries\upshape}
+\renewcommand*{\namestyle}[1]{{\namefont\color{color1}#1}}
 \renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
 
 \usepackage[utf8]{inputenc}
-\usepackage{hyperref}
-\hypersetup{
-    colorlinks=true,
-    linkcolor=blue,
-    filecolor=magenta,
-    urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
-    pdfpagemode=FullScreen,
-}
+% moderncv loads hyperref at end of preamble; pass options via PassOptionsToPackage
+\PassOptionsToPackage{colorlinks=true,linkcolor=blue,filecolor=magenta,urlcolor=blue,pdfpagemode=FullScreen}{hyperref}
 \usepackage[scale=0.80]{geometry}
 \usepackage{import}
 
